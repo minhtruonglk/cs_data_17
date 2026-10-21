@@ -21,9 +21,9 @@ st.set_page_config(
 # --- 1. TỐI ƯU HÓA ĐỌC DỮ LIỆU TỪ 3 FILE EXCEL ---
 @st.cache_data(show_spinner="Đang đọc dữ liệu từ Excel (Gần 900k bản ghi)...")
 def load_enterprise_data():
-    sales_path = "sales_data.xlsx"
-    emp_path = "employee_data.xlsx"
-    inv_path = "inventory_data.xlsx"
+    sales_path = "example_data/sales_data.xlsx"
+    emp_path = "example_data/employee_data.xlsx"
+    inv_path = "example_data/inventory_data.xlsx"
 
     if not (os.path.exists(sales_path) and os.path.exists(emp_path) and os.path.exists(inv_path)):
         st.error("❌ Không tìm thấy đủ 3 file: sales_data.xlsx, employee_data.xlsx, inventory_data.xlsx!")
